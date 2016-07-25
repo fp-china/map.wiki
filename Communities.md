@@ -14,7 +14,7 @@
 ### Haskell
 
 * QQ 群 72874436
-* Slack 入口 http://invite.haskell-china.org
+* Slack 入口 http://fpchat.com/ (新创建: http://invite.haskell-china.org )
 * 论坛 http://a.haskellcn.org
 * 挂载其他社区的子论坛 http://clj.im/c/haskell
 * 微博 http://weibo.com/haskellcnorg
