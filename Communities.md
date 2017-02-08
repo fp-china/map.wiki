@@ -2,6 +2,10 @@
 
 > Site map of Functional programming groups in China.
 
+### FP 混合
+
+* 微信群(`jiyinyiyong` 手工邀请)
+
 ### Clojure
 
 * QQ 群 130107204
@@ -38,3 +42,7 @@
 有知道其他社区可以点开编辑模式追加~
 
 > 注意这里主要面向普通群, 方便新手和开发者加入. 某些高端群请注意手工审核, 避免新手涌入.
+
+### Elm 群
+
+* 微信群(`jiyinyiyong` 手工邀请)
