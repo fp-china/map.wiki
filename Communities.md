@@ -4,6 +4,7 @@
 
 ### FP 混合
 
+* Discord https://discord.gg/CXkwkFC
 * 微信群(`jiyinyiyong` 手工邀请)
 
 ### Clojure
@@ -31,6 +32,14 @@
 * Slack 入口 http://elixir-slackin.herokuapp.com/
 * 论坛 http://elixir-cn.com
 * 微博 http://weibo.com/elixircn
+* 微信群(发消息给 `jiyinyiyong` 手工邀请)
+
+### Elm/OCaml
+
+* 微信群(发消息给 `jiyinyiyong` 手工邀请)
+
+### WebAssembly
+
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
 
 ### Scala
