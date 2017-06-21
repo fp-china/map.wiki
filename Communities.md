@@ -34,7 +34,7 @@
 * 微博 http://weibo.com/elixircn
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
 
-### Elm/OCaml
+### Elm&Reason&BuckleScript 群
 
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
 
@@ -51,10 +51,6 @@
 有知道其他社区可以点开编辑模式追加~
 
 > 注意这里主要面向普通群, 方便新手和开发者加入. 某些高端群请注意手工审核, 避免新手涌入.
-
-### Elm&BuckleScript&Reason 群
-
-* 微信群(`jiyinyiyong` 手工邀请)
 
 ### LISP
 
