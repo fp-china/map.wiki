@@ -4,8 +4,9 @@
 
 ### FP 混合
 
-* Discord https://discord.gg/CXkwkFC
+* 中文 Discord https://discord.gg/CXkwkFC
 * 微信群(`jiyinyiyong` 手工邀请)
+* 国外 Discord https://discord.gg/nntGvbh
 
 ### Clojure
 
@@ -37,6 +38,7 @@
 ### Elm&Reason&BuckleScript 群
 
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
+* 国外 Slack https://elmlang.herokuapp.com/
 
 ### WebAssembly
 
