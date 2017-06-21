@@ -56,6 +56,8 @@
 
 * 微信群(`jiyinyiyong` 手工邀请)
 
-### Scheme&CommonLisp
+### LISP
+
+Scheme&CommonLisp
 
 * 微信群(`jiyinyiyong` 手工邀请)
