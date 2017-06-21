@@ -52,6 +52,10 @@
 
 > 注意这里主要面向普通群, 方便新手和开发者加入. 某些高端群请注意手工审核, 避免新手涌入.
 
-### Elm 群
+### Elm&BuckleScript&Reason 群
+
+* 微信群(`jiyinyiyong` 手工邀请)
+
+### Scheme&CommonLisp
 
 * 微信群(`jiyinyiyong` 手工邀请)
