@@ -5,7 +5,6 @@
 ### FP 混合
 
 * 中文 Discord https://discord.gg/CXkwkFC
-* 微信群(`jiyinyiyong` 手工邀请)
 * 国外 Discord https://discord.gg/nntGvbh
 
 ### Clojure
