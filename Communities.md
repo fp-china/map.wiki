@@ -2,10 +2,11 @@
 
 > Site map of Functional programming groups in China.
 
-### FP 混合
+### FP 水群
 
 * 中文 Discord https://discord.gg/CXkwkFC
 * 国外 Discord https://discord.gg/nntGvbh
+* 微信群(不建议加, 太水了)
 
 ### Clojure
 
@@ -45,6 +46,7 @@
 
 ### Scala
 
+* 微信群(`jiyinyiyong` 手工邀请)
 * QQ 群 231809997 (高级群, 需要答题验证)
 
 ### LISP
