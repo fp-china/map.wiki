@@ -10,39 +10,42 @@
 
 ### Clojure
 
-* QQ 群 130107204
-* Slack 入口 http://clojurians.net/
 * 论坛 http://clojure-china.org
-* 导航 http://map.clj.im
-* 微博 http://weibo.com/clojurechina
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
+* 导航 http://map.clj.im
+* QQ 群 130107204
+* 英文 Discord https://discord.gg/X6yrEjc
+* 英文 Slack http://clojurians.net/
+* 微博 http://weibo.com/clojurechina
 
 ### Haskell
 
 * QQ 群 72874436
+* 微信群(发消息给 `jiyinyiyong` 手工邀请)
 * Slack 入口 http://fpchat.com/ (新创建: http://invite.haskell-china.org )
 * 论坛 http://a.haskellcn.org
 * 挂载其他社区的子论坛 http://clj.im/c/haskell
 * 微博 http://weibo.com/haskellcnorg
 * 新闻机器人微博 http://weibo.com/haskellchina
-* 微信群(发消息给 `jiyinyiyong` 手工邀请)
 
 ### Elixir
 
+* 微信群(发消息给 `jiyinyiyong` 手工邀请)
 * QQ 群 249122869
-* Slack 入口 http://elixir-slackin.herokuapp.com/
+* 英文 Slack http://elixir-slackin.herokuapp.com/
 * 论坛 http://elixir-cn.com
 * 微博 http://weibo.com/elixircn
-* 微信群(发消息给 `jiyinyiyong` 手工邀请)
 
 ### Elm&Reason&BuckleScript 群
 
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
-* 国外 Slack https://elmlang.herokuapp.com/
+* 英文论坛 https://reasonml.chat/
+* 英文 Slack https://elmlang.herokuapp.com/
 
 ### WebAssembly
 
 * 微信群(发消息给 `jiyinyiyong` 手工邀请)
+* 分类论坛 https://www.w3ctech.com/category/18
 
 ### Scala
 
