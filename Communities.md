@@ -56,6 +56,7 @@
 
 Scheme&CommonLisp
 
+* Scheme 中文社区  http://theschemer.org/
 * 微信群(`jiyinyiyong` 手工邀请)
 
 ----
